@@ -1,0 +1,182 @@
+/* --- System Design Tokens --- */
+:root {
+    --primary-teal: #009688;
+    --dark-teal: #00796b;
+    --accent-cyan: #00bcd4;
+    --bg-light: #f4f7f6;
+    --text-dark: #2c3e50;
+    --text-muted: #607d8b;
+    --white: #ffffff;
+    --shadow-md: 0 10px 30px rgba(0, 150, 136, 0.08);
+    --radius-lg: 12px;
+}
+
+/* --- Global Modern Resets --- */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', sans-serif;
+}
+
+body {
+    background: var(--bg-light);
+    color: var(--text-dark);
+    display: flex;
+    flex-direction: column;
+    min-height: 100vh;
+}
+
+/* --- Premium Header & Navbar --- */
+.site-header {
+    background: var(--white);
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px 8%;
+    box-shadow: 0 2px 10px rgba(0,0,0,0.03);
+}
+
+.logo {
+    font-size: 22px;
+    font-weight: 700;
+    color: var(--text-dark);
+}
+
+.logo span {
+    color: var(--primary-teal);
+}
+
+.navbar {
+    display: flex;
+    gap: 24px;
+}
+
+.nav-link {
+    color: var(--text-muted);
+    text-decoration: none;
+    font-size: 16px;
+    font-weight: 500;
+    transition: all 0.3s ease;
+    padding: 6px 12px;
+    border-radius: 6px;
+}
+
+.nav-link:hover, .nav-link.active {
+    color: var(--white);
+    background: var(--primary-teal);
+}
+
+/* --- Main Dashboard Layout --- */
+.main-content {
+    flex: 1;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 40px 20px;
+}
+
+.hero-section {
+    background: var(--white);
+    max-width: 750px;
+    width: 100%;
+    padding: 50px 40px;
+    border-radius: var(--radius-lg);
+    box-shadow: var(--shadow-md);
+    border-left: 6px solid var(--accent-cyan);
+}
+
+.main-heading {
+    font-size: 36px;
+    color: var(--text-dark);
+    margin-bottom: 8px;
+}
+
+.sub-heading {
+    font-size: 20px;
+    color: var(--primary-teal);
+    margin-bottom: 24px;
+}
+
+.description-text {
+    font-size: 16px;
+    color: var(--text-muted);
+    line-height: 1.7;
+}
+
+/* --- Professional Team Profile Layout --- */
+.badge {
+    display: inline-block;
+    background: rgba(0, 188, 212, 0.1);
+    color: var(--accent-cyan);
+    padding: 6px 14px;
+    font-size: 13px;
+    font-weight: 600;
+    border-radius: 20px;
+    margin-bottom: 15px;
+    text-transform: uppercase;
+}
+
+.developer-profile {
+    margin: 25px 0;
+    padding: 20px;
+    background: #f8faf9;
+    border-radius: 8px;
+    border: 1px dashed #cedad6;
+}
+
+.developer-profile h3 {
+    font-size: 16px;
+    color: var(--text-dark);
+    margin-bottom: 10px;
+}
+
+.developer-profile ul {
+    list-style: none;
+}
+
+.developer-profile li {
+    font-size: 15px;
+    color: var(--text-muted);
+    margin-bottom: 8px;
+    position: relative;
+    padding-left: 20px;
+}
+
+.developer-profile li strong {
+    color: var(--text-dark);
+}
+
+.developer-profile li::before {
+    content: "▹";
+    position: absolute;
+    left: 0;
+    color: var(--primary-teal);
+}
+
+/* --- Buttons --- */
+.btn {
+    display: inline-block;
+    padding: 12px 28px;
+    font-size: 15px;
+    font-weight: 600;
+    text-decoration: none;
+    border-radius: 30px;
+    transition: all 0.2s;
+    background: linear-gradient(135deg, var(--primary-teal), var(--accent-cyan));
+    color: var(--white);
+    box-shadow: 0 4px 15px rgba(0, 188, 212, 0.3);
+}
+
+.btn:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 6px 20px rgba(0, 188, 212, 0.4);
+}
+
+.site-footer {
+    text-align: center;
+    padding: 20px;
+    background: #eef2f1;
+    color: var(--text-muted);
+    font-size: 14px;
+}
